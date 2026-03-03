@@ -1,0 +1,1 @@
+uv run pyinstaller --noconsole --onefile --icon="logo.ico" --add-data "logo.ico;." --name="Template Master" main.py
